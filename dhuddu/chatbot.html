@@ -18,12 +18,17 @@
         function ChatInput(){
            return (
             <>
-            <input placeholder="Send a message to me" size="30" />
+            <input 
+            placeholder="Send a message to me"
+             size="30"
+              />
            <button>Send</button>
         </>);
         }
-        function ChatMessage(props){
-            const {message,sender}=props;
+        //function ChatMessage(props){
+        function ChatMessage( {message,sender}){
+            //const {message,sender}=props;
+            /*
                 if(sender==='robot'){
                     return(
                 <div>
@@ -33,26 +38,27 @@
              );
                 };
                 {
+                */
                return(
-                <div>
+                 <div>
+                  {sender==='robot' &&  
+                  (<img src="robot.png" width="60"/>)}
                 {message}
-                <img src="user.png" width="60"/>
+               {sender==='user'&& <img src="user.png" width="60"/>}
                 </div>
              );
                 };
-             
-        }
-        const app=(
-            <>
+                function App(){
+          return( <>
             <ChatInput />
             <ChatMessage message="hello chatbot" sender="user"/>
             <ChatMessage message="Hi!how can i help you?"sender="robot" />
             <ChatMessage message="Today's Date?" sender="user"/>
             <ChatMessage message="Today's Date is Octobor 17"sender="robot"/>
-        </>
-    );
+        </>);
+                };
       const container = document.querySelector('.js-container');
-      ReactDOM.createRoot(container).render(app);
+      ReactDOM.createRoot(container).render(<App />);
   
     </script>
   </body>
