@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+      
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+   <script src="https://unpkg.com/supersimpledev/dayjs.js"></script>
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+        
+         function Item({name,price,discountPrice}){
+          
+            return(
+              <>
+              <button onClick={clicked}>clicked 0 times</button>
+                <p>name</p>
+                {discountPrice?
+                    <>
+                    <p><del>price:${price}</del></p>
+                    <p>discountPrice:${discountPrice}</p>
+                    </>:
+                <p>Price:${price}</p>}
+                <button>Add to cart</button>
+</>
+            );
+              const [currInput,setcurrInput]=React.useState('0');
+          function saveInput(event){
+            setcurrInput(event.target.value);
+          }
+         };
+         let count=0;
+         function clicked(){
+           count++;
+              console.log(count);
+         }
+        
+
+        function App(){
+            return(
+                <>
+                <Item 
+                name="Cotton Socks"
+                          price="₹10"
+                          discountPrice="₹5"
+                          />
+                           <Item 
+                           name="T-shirt"
+                          price="₹1000"
+                          />
+                          </>
+            );
+        }
+      const container = document.querySelector('.js-container');
+ ReactDOM.createRoot(container).render(<App/>);
+
+    </script>
+  </body>
+</html>
