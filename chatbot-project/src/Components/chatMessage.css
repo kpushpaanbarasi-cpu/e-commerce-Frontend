@@ -1,0 +1,17 @@
+  .robot-img{
+       width:45px;
+       height:45px;
+    }
+    .user-img{
+       width:45px;
+       height:45px;
+       border-radius:50%;
+    }
+      .chat-user{
+        display:flex;
+        justify-content:end;
+      }
+      .chat-robot{
+        display:flex;
+      }
+    

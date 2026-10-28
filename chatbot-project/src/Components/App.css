@@ -1,0 +1,21 @@
+
+      .app-component{
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        height: 100vh;
+        display:flex;
+        flex-direction: column;
+      }
+          .body-ele{
+      flex-grow:1;
+      overflow-y:auto;
+      padding:10px 0;
+      overflow: scroll;
+      scrollbar-width: none;
+    }
+    .title{
+      font-size:20px;
+      text-align: center;
+      color: gray;
+    }
