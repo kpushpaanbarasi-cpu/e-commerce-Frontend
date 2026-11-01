@@ -4,7 +4,6 @@ import {CheckoutPage} from './Pages/checkout-folder/checkoutPage';
 import {OrderPage} from './Pages/orderPage';
 import {TrackingPage} from './Pages/trackingPage';
 import './App.css'
-
 function App() {
  return (
 <Routes>
