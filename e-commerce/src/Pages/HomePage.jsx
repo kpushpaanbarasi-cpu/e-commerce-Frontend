@@ -1,14 +1,13 @@
+import axios from 'axios';
 import {Header} from '../shared-components/Header';
 import { products } from '../../../starting-code/ecommerce-project-main/data/products.js';
 import'./HomePage.css';
 
 export function HomePage(){
-    fetch('http://localhost:3000/products')
+    axios.get('http://localhost:3000/products')
     .then((response)=>{
-        return response.json();
-    }).then((data)=>{
-        console.log(data);
-    })
+        console.log(response.data);
+    });
     return (
         <>
         <title>Ecommerce Project</title>
