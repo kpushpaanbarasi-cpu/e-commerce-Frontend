@@ -128,7 +128,7 @@ import {CheckoutHeader} from './checkoutHeader';
               Place your order
             </button>
             </>
-                 )};
+                 )}
         
         </div>
       </div>
