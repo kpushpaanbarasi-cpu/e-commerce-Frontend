@@ -1,7 +1,7 @@
 import axios from 'axios';
 import {useState,useEffect} from 'react';
 import{Routes,Route} from 'react-router';
-import {HomePage} from './Pages/HomePage';
+import {HomePage} from './Pages/home/HomePage';
 import {CheckoutPage} from './Pages/checkout-folder/checkoutPage';
 import {OrderPage} from './Pages/orderPage';
 import {TrackingPage} from './Pages/trackingPage';
