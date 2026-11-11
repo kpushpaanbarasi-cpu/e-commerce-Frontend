@@ -8,14 +8,16 @@ import {CheckoutHeader} from './checkoutHeader';
   const [deliveryOptions,setDeliveryOptions]=useState([]);
   const [paymentSummary,setpaymentSummary]=useState(null);
     useEffect(()=>{
-      axios.get('/api/delivery-options?expand=estimatedDeliveryTime')
-      .then((response)=>{
-        setDeliveryOptions(response.data);
-      });
-      axios.get('/api/payment-summary')
-      .then((response)=>{
+      const getDeliveryOptions=async()=>{
+        const response=await axios.get('/api/delivery-options?expand=estimatedDeliveryTime')
+          setDeliveryOptions(response.data);
+      };
+      const getPaymentSummary=async()=>{
+        const response=await axios.get('/api/payment-summary')
         setpaymentSummary(response.data);
-      });
+      };
+      getDeliveryOptions();
+      getPaymentSummary();
     },[]);
     return(
         <>
