@@ -18,7 +18,7 @@ function App() {
  return (
 <Routes>
   <Route index element={<HomePage cart={cartItems} loadCart={loadCart}/>}/>
-  <Route path="checkout" element={<CheckoutPage cart={cartItems} setCart={setCartItems}/>}/>
+  <Route path="checkout" element={<CheckoutPage cart={cartItems} setCart={setCartItems} loadCart={loadCart}/>}/>
   <Route path="orders" element={<OrderPage cart={cartItems}/>}/>
   <Route path="tracking/:orderId/:productId" element={<TrackingPage cart={cartItems}/>}/>
 </Routes>

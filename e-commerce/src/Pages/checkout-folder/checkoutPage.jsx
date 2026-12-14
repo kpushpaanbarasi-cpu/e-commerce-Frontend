@@ -4,7 +4,7 @@ import './checkoutPage.css';
 import {CheckoutHeader} from './checkoutHeader';
  import {OrderSummary} from './orderSummary';
  import {PaymentSummary} from './paymentSummary';
- export function CheckoutPage({cart,setCart}){
+ export function CheckoutPage({cart,setCart,loadCart}){
   const [deliveryOptions,setDeliveryOptions]=useState([]);
   const [paymentSummary,setpaymentSummary]=useState(null);
     useEffect(()=>{
@@ -18,7 +18,7 @@ import {CheckoutHeader} from './checkoutHeader';
       };
       getDeliveryOptions();
       getPaymentSummary();
-    },[]);
+    },[cart]);
     return(
         <>
           <title>CheckoutPage</title>
@@ -28,7 +28,7 @@ import {CheckoutHeader} from './checkoutHeader';
       <div className="page-title">Review your order</div>
 
       <div className="checkout-grid">
-     <OrderSummary deliveryOptions={deliveryOptions} cart={cart} setCart={setCart}/>
+     <OrderSummary deliveryOptions={deliveryOptions} cart={cart} setCart={setCart} loadCart={loadCart}/>
        <PaymentSummary paymentSummary={paymentSummary}/>
       </div>
     </div>
