@@ -9,7 +9,7 @@ export function OrderSummary({deliveryOptions, cart,loadCart}){
                      <div key={cartItem.product.id} className="cart-item-container">
              <DeliveryDate deliveryOptions={deliveryOptions} cartItem={cartItem}/>
                 <div className="cart-item-details-grid">
-             <CartItems cartItem={cartItem}/>
+             <CartItems cartItem={cartItem} loadCart={loadCart}/>
                   <div className="delivery-options">
                    <DeliveryOptions deliveryOptions={deliveryOptions} cartItem={cartItem} loadCart={loadCart}/>
                   </div>
