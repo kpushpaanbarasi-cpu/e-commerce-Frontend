@@ -55,7 +55,7 @@ export function Products({product, loadCart}){
                 onClick={
                     async () => {
                        await axios.post('/api/cart-items',{productId: product.id,
-                            Quantity
+                            quantity: Quantity
                         });
                         await  loadCart();
                     }

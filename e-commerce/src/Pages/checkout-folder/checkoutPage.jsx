@@ -29,7 +29,7 @@ import {CheckoutHeader} from './checkoutHeader';
 
       <div className="checkout-grid">
      <OrderSummary deliveryOptions={deliveryOptions} cart={cart} setCart={setCart} loadCart={loadCart}/>
-       <PaymentSummary paymentSummary={paymentSummary}/>
+       <PaymentSummary paymentSummary={paymentSummary} loadCart={loadCart}/>
       </div>
     </div>
     </>
