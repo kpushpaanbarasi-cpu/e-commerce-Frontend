@@ -1,7 +1,7 @@
  import {formatMoney} from '../utils/money';
  import dayjs from 'dayjs';
  import axios from 'axios';
-export function DeliveryOptions({cartItem,deliveryOptions,onDeliveryOptionChange,loadCart}){
+export function DeliveryOptions({cartItem,deliveryOptions,loadCart}){
     return(
         <>
            <div className="delivery-options-title">

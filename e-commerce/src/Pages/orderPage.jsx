@@ -4,7 +4,7 @@ import {useState,useEffect,Fragment} from 'react';
 import {Header} from '../shared-components/Header';
 import {OrdersGrid} from './checkout-folder/orderGrid';
 
-export function OrderPage({cart}){
+export function OrderPage({cart,loadCart}){
   const [Orders,setOrders]=useState([]);
   useEffect(()=>{
     const fetchProducts=async()=>{
@@ -20,7 +20,7 @@ return (
     <div className="orders-page">
       <div className="page-title">Your Orders</div>
 
-    <OrdersGrid Orders={Orders}/>
+    <OrdersGrid Orders={Orders} loadCart={loadCart} />
     </div>
 </>
 );

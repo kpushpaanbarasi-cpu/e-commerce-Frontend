@@ -1,6 +1,6 @@
 .orders-page {
-  max-width: 850px;
-  margin-top: 90px;
+  max-width: 1000px;
+  margin-top: 110px;
   margin-bottom: 100px;
   padding-left: 20px;
   padding-right: 20px;
@@ -16,7 +16,7 @@
 .orders-page .page-title {
   font-weight: 700;
   font-size: 26px;
-  margin-bottom: 25px;
+  margin-bottom: 30px;
 }
 
 .orders-page .orders-grid {
@@ -36,6 +36,7 @@
   padding: 20px 25px;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
+  font-size:20px;
 }
 
 .orders-page .order-header-left-section {
@@ -44,12 +45,13 @@
 }
 
 .orders-page .order-header-label {
-  font-weight: 700;
+  font-weight: 1000;
 }
 
 .orders-page .order-date,
 .orders-page .order-total {
   margin-right: 45px;
+ 
 }
 
 .orders-page .order-header-right-section {
@@ -97,6 +99,7 @@
   column-gap: 35px;
   row-gap: 60px;
   align-items: center;
+   font-size:20px;
 }
 
 @media (max-width: 800px) {
@@ -123,7 +126,7 @@
 }
 
 .orders-page .product-name {
-  font-weight: 700;
+  font-weight: 800;
   margin-bottom: 5px;
 }
 

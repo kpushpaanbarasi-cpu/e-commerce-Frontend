@@ -23,7 +23,7 @@
    will divide the grid into 7 columns instead of 8. */
 @media (max-width: 2000px) {
   .home-page .products-grid {
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(6, 1fr);
   }
 }
 
@@ -83,7 +83,7 @@
   justify-content: center;
   align-items: center;
 
-  height: 180px;
+  height: 220px;
   margin-bottom: 20px;
 }
 
@@ -96,8 +96,10 @@
 }
 
 .home-page .product-name {
-  height: 40px;
+  height: 60px;
   margin-bottom: 5px;
+  font-weight:400;
+  font-size:20px;
 }
 
 .home-page .product-rating-container {
@@ -107,7 +109,7 @@
 }
 
 .home-page .product-rating-stars {
-  width: 100px;
+  width: 120px;
   margin-right: 6px;
 }
 
@@ -118,7 +120,7 @@
 }
 
 .home-page .product-price {
-  font-weight: 700;
+  font-weight: 800;
   margin-bottom: 10px;
 }
 
@@ -132,7 +134,7 @@
 
 .home-page .added-to-cart {
   color: rgb(25, 135, 84);
-  font-size: 16px;
+  font-size: 20px;
 
   display: flex;
   align-items: center;

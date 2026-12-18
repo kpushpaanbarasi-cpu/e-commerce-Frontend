@@ -10,8 +10,9 @@ return (
 <div className="header">
       <div className="left-section">
         <NavLink to="/" className="header-NavLink">
-          <img className="logo"
-            src="images/logo-white.png" />
+         <div className="store-logo">
+  Mystore
+</div>
           <img className="mobile-logo"
             src="images/mobile-logo-white.png" />
         </NavLink>
