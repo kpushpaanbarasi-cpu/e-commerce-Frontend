@@ -3,6 +3,7 @@ import axios from "axios";
 import {useState} from 'react';
 export function Products({product, loadCart}){
                     const [Quantity, setQuantity] = useState(1);
+                    const [showMessage,setShowMessage]=useState(false);
            return(
                              <div className="product-container">
                 <div className="product-image-container">
@@ -46,7 +47,8 @@ export function Products({product, loadCart}){
 
                 <div className="product-spacer"></div>
 
-                <div className="added-to-cart">
+                <div className="added-to-cart"
+                style={{opacity:showMessage?1:0,}}>
                     <img src="images/icons/checkmark.png" />
                     Added
                 </div>
@@ -58,6 +60,10 @@ export function Products({product, loadCart}){
                             quantity: Quantity
                         });
                         await  loadCart();
+                        setShowMessage(true);
+                        setTimeout(()=>{
+                            setShowMessage(false);
+                        },2000);
                     }
                 }>
                     Add to Cart
