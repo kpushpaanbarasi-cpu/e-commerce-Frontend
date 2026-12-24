@@ -42,7 +42,7 @@ const isDelivered=deliveryPercent===100;
 <Header cart={cart}/>
  <div class="tracking-page">
       <div class="order-tracking">
-        <Link className="back-to-orders-link link-primary" href="/orders">
+        <Link className="back-to-orders-link link-primary" to="/orders">
           View all orders
         </Link>
 
