@@ -8,6 +8,10 @@
     {
       "source": "/images/:path*",
       "destination": "https://react-e-commerce-o1ya.onrender.com/images/:path*"
+    },
+    {
+         "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
