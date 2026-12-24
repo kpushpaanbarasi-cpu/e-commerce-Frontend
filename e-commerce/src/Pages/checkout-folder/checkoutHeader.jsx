@@ -10,9 +10,7 @@ export function CheckoutHeader({cart}){
 <div className="checkout-header">
       <div className="header-content">
         <div className="checkout-header-left-section">
-          <Link to="/">
-            <img className="logo" src="images/logo.png" />
-            <img className="mobile-logo" src="images/mobile-logo.png" />
+          <Link to="/" className="return-to-home-link">Mystore
           </Link>
         </div>
 
